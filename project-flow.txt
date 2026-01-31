@@ -1,0 +1,5 @@
+1. pip install openai-whisper torch sounddevice numpy
+2. pip install vosk sounddevice
+
+
+button click → audio routing → capture → model → text → UI → logs
